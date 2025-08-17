@@ -27,8 +27,6 @@ class TypechoCloudUpload_Plugin implements Typecho_Plugin_Interface
 {
     public static function activate()
     {
-        // 插件激活逻辑
-        // 文件完整性检查已移至showCopyrightNotice方法中
         
         Typecho_Plugin::factory('Widget_Upload')->uploadHandle = array('TypechoCloudUpload_Plugin', 'uploadToCloud');
         Typecho_Plugin::factory('Widget_Upload')->modifyHandle = array('TypechoCloudUpload_Plugin', 'modifyToCloud');
